@@ -1,0 +1,4 @@
+interface:
+  display_name: "AMPS iOS SDK Integration"
+  short_description: "接入或升级 iOS AMPS 聚合 SDK（自动识别 CocoaPods/Gitee 私有库、OC/Swift 路由、验证预初始化常量与避坑）"
+  default_prompt: "Use $amps-ios-integration to inspect this iOS project, resolve CocoaPods/Gitee SDK versions, and integrate or upgrade requested ad channels and formats."

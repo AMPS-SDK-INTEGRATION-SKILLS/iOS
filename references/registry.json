@@ -1,0 +1,79 @@
+{
+  "hdoc": {
+    "base_url": "https://h-doc.adscope.com.cn/docs",
+    "topics": {
+      "config": "SDK-jie-ru-pei-zhi-kEuk",
+      "init": "KOwSz7",
+      "compat": "aSGzfT",
+      "splash": "PqBYQM",
+      "unified_native": "yuan-sheng-UnifiedNative-Ui84",
+      "native_express": "VMlAYL",
+      "reward": "reIPmU",
+      "banner": "8gGC2E",
+      "interstitial": "VbY3Ex",
+      "draw": "xin-xi-shi-pin-liu-Draw",
+      "changelog": "dbYGAl",
+      "errors": "LN4Dut",
+      "wechat": "wei-xin-xiao-cheng-xu-zhi-chi-clTn",
+      "ios14": "tHYNJG",
+      "ad_network": "AdScope-di-san-fang-guang-gao-wang-luo-xin-xi-ping-tai-iOS",
+      "privacy": "nu3dUw",
+      "test": "ce-shi-gong-ju",
+      "flutter": "GjX6Pgtw"
+    }
+  },
+  "gitee_discovery": [
+    "https://gitee.com/api/v5/users/adscope_admin/repos?per_page=100&page=1",
+    "https://gitee.com/api/v5/orgs/adscope/repos?per_page=100&page=1"
+  ],
+  "core_repos": {
+    "AMPSAdSDK": {
+      "git": "https://gitee.com/adscope/amps-ad-sdk.git",
+      "pod_name": "AMPSAdSDK",
+      "description": "AMPS 聚合核心 SDK（优先走 CocoaPods 公有源或 Gitee 私有库）"
+    },
+    "AdScopeFoundation": {
+      "git": "https://gitee.com/adscope/adscope-foundation.git",
+      "pod_name": "AdScopeFoundation",
+      "description": "基础库（由 AMPSAdSDK 自动传递或按需通过私有库显式指定）"
+    },
+    "AMPSTest": {
+      "git": "https://gitee.com/adscope_admin/AMPSTest.git",
+      "pod_name": "AMPSTest",
+      "description": "iOS 调试工具（仅 Debug 包使用，上线前建议彻底移除）"
+    }
+  },
+  "channels": {
+    "asnp": {"name": "优加(ASNP)", "aliases": ["asnp", "youjia", "优加"], "pod": "AMPSASNPAdapter", "git": "https://gitee.com/adscope/AMPSASNPAdapter.git", "manager_const": "kAMPSAdapterSDKManagerNameASNP"},
+    "bz": {"name": "倍孜(BZ)", "aliases": ["bz", "beizi", "倍孜"], "pod": "AMPSBZAdapter", "git": "https://gitee.com/adscope/AMPSBZAdapter.git", "manager_const": "kAMPSAdapterSDKManagerNameBZ"},
+    "gdt": {"name": "优量汇(GDT)", "aliases": ["gdt", "ylh", "tencent", "优量汇", "广点通"], "pod": "AMPSGDTAdapter", "git": "https://gitee.com/adscope/AMPSGDTAdapter.git", "manager_const": "kAMPSAdapterSDKManagerNameGDT"},
+    "ks": {"name": "快手(KS)", "aliases": ["ks", "kuaishou", "快手"], "pod": "AMPSKSAdapter", "git": "https://gitee.com/adscope/AMPSKSAdapter.git", "manager_const": "kAMPSAdapterSDKManagerNameKS"},
+    "gm": {"name": "穿山甲GroMore(GM)", "aliases": ["gm", "gromore"], "pod": "AMPSGMAdapter", "git": "https://gitee.com/adscope/AMPSGMAdapter.git", "manager_const": "kAMPSAdapterSDKManagerNameGroMore"},
+    "csj": {"name": "穿山甲(CSJ)", "aliases": ["csj", "pangle", "穿山甲"], "pod": "AMPSCSJAdapter", "git": "https://gitee.com/adscope/AMPSCSJAdapter.git", "manager_const": "kAMPSAdapterSDKManagerNameCSJ"},
+    "bd": {"name": "百度(BD)", "aliases": ["bd", "baidu", "百度"], "pod": "AMPSBDAdapter", "git": "https://gitee.com/adscope/AMPSBDAdapter.git", "manager_const": "kAMPSAdapterSDKManagerNameBD"},
+    "sg": {"name": "Sigmob(SG)", "aliases": ["sg", "sigmob"], "pod": "AMPSSGAdapter", "git": "https://gitee.com/adscope/AMPSSGAdapter.git", "manager_const": "kAMPSAdapterSDKManagerNameSG"},
+    "jd": {"name": "京东(JD)", "aliases": ["jd", "jad", "jingdong", "京东", "京媒"], "pod": "AMPSJDAdapter", "git": "https://gitee.com/adscope/AMPSJDAdapter.git", "manager_const": "kAMPSAdapterSDKManagerNameJD"},
+    "qm": {"name": "趣盟(QM)", "aliases": ["qm", "qumeng", "趣盟"], "pod": "AMPSQMAdapter", "git": "https://gitee.com/adscope/AMPSQMAdapter.git", "manager_const": "kAMPSAdapterSDKManagerNameQM"},
+    "oct": {"name": "章鱼(OCT)", "aliases": ["oct", "octopus", "章鱼"], "pod": "AMPSOCTAdapter", "git": "https://gitee.com/adscope/AMPSOCTAdapter.git", "manager_const": "kAMPSAdapterSDKManagerNameOCT"},
+    "ms": {"name": "美数(MS)", "aliases": ["ms", "meishu", "美数"], "pod": "AMPSMSAdapter", "git": "https://gitee.com/adscope/AMPSMSAdapter.git", "manager_const": "kAMPSAdapterSDKManagerNameMS"},
+    "ms3": {"name": "美数3.x(MSV3)", "aliases": ["ms3", "msv3", "ms3x", "美数3"], "pod": "AMPSMSV3Adapter", "git": "https://gitee.com/adscope/AMPSMSV3Adapter.git", "manager_const": null},
+    "fg": {"name": "方歌(FG)", "aliases": ["fg", "sy", "fangge", "方歌"], "pod": "AMPSFGAdapter", "git": "https://gitee.com/adscope_admin/AMPSFGAdapter.git", "manager_const": null},
+    "ptg": {"name": "泛为(PTG/MP)", "aliases": ["ptg", "mp", "fanwei", "泛为"], "pod": "AMPSPTGAdapter", "git": "https://gitee.com/adscope/AMPSPTGAdapter.git", "manager_const": null},
+    "yk": {"name": "优酷(YK)", "aliases": ["yk", "youku", "优酷"], "pod": "AMPSYKAdapter", "git": "https://gitee.com/adscope/AMPSYKAdapter.git", "manager_const": null},
+    "sdm": {"name": "酷盈(SDM/Taku)", "aliases": ["sdm", "taku", "kuying", "酷盈"], "pod": "AMPSSDMAdapter", "git": "https://gitee.com/adscope/AMPSSDMAdapter.git", "manager_const": null},
+    "ap": {"name": "布鲁肯(AP/Adprof)", "aliases": ["ap", "adprof", "buluken", "布鲁肯"], "pod": "AMPSAPAdapter", "git": "https://gitee.com/adscope/AMPSAPAdapter.git", "manager_const": null},
+    "ubix": {"name": "Ubix", "aliases": ["ubix"], "pod": "AMPSUBIXAdapter", "git": "https://gitee.com/adscope/AMPSUBIXAdapter.git", "manager_const": null},
+    "yt": {"name": "优推(YT)", "aliases": ["yt", "youtui", "优推"], "pod": "AMPSYTAdapter", "git": "https://gitee.com/adscope_admin/AMPSYTAdapter.git", "manager_const": null, "min_ios": "12.0"},
+    "gain": {"name": "数字悦动(AdGain)", "aliases": ["gain", "adgain", "shuziyuedong", "数字悦动"], "pod": "AMPSAdGainAdapter", "git": "https://gitee.com/adscope_admin/AMPSAdGainAdapter.git", "manager_const": null},
+    "mg": {"name": "芒果(MG)", "aliases": ["mg", "mango", "芒果"], "pod": "AMPSMGAdapter", "git": "https://gitee.com/adscope_admin/AMPSMGAdapter.git", "manager_const": null},
+    "yf": {
+      "name": "亿帆风船(YF/FC)",
+      "aliases": ["yf", "fc", "fengchuan", "yifan", "风船", "亿帆"],
+      "pod": "AMPSYFAdapter",
+      "git": "https://gitee.com/adscope/AMPSYFAdapter.git",
+      "manager_const": null,
+      "pod_caveat": "必须显式写 pod 'YFAdsSDK', '<ver>', :subspecs => ['YFAdsSDK']，防止默认 subspecs 拉入 6 个重复渠道适配器"
+    },
+    "lm": {"name": "领摩(LM)", "aliases": ["lm", "lingmo", "领摩"], "pod": "AMPSLMAdapter", "git": "https://gitee.com/adscope_admin/AMPSLMAdapter.git", "manager_const": null}
+  }
+}
